@@ -1,0 +1,1 @@
+from ui.ui_main import MainWindow as JarvisUI
